@@ -107,3 +107,9 @@ header nav{font-size:.72rem;gap:10px 14px}
 @media(max-width:480px){
 .scene-label{bottom:1%}.scene-label b{font-size:.73rem;padding:3px 10px}
 }
+.setup-pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,26px)}
+.setup-pair img{border-radius:12px;height:auto}
+.setup-pair a{display:block}
+.setup-pair figcaption{margin-top:10px}
+.setup-pair span{color:var(--ice)}
+@media(max-width:680px){.setup-pair{grid-template-columns:1fr;gap:20px}}
