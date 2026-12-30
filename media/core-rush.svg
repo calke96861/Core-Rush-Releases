@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 86" role="img" aria-label="Core Rush">
+<defs>
+<linearGradient id="ice" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#c4ecff"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffcc54"/><stop offset="1" stop-color="#ff6519"/></linearGradient>
+<path id="r" fill-rule="evenodd" d="M0 0H30L38 8V28L31 35L39 54H24L17 37H14V54H0ZM14 12V25H24V12Z"/>
+<g id="core">
+<path d="M9 0H38V13H15V41H38V54H9L0 45V9Z"/>
+<path transform="translate(44)" fill-rule="evenodd" d="M9 0H29L38 9V45L29 54H9L0 45V9ZM14 12V42H24V12Z"/>
+<use href="#r" x="88"/>
+<path transform="translate(132)" d="M0 0H38V12H14V21H34V32H14V42H38V54H0Z"/>
+</g>
+<g id="rush">
+<use href="#r"/>
+<path transform="translate(44)" d="M0 0H14V41H24V0H38V45L29 54H9L0 45Z"/>
+<path transform="translate(88)" d="M9 0H38V12H14V20H30L38 28V45L29 54H0V42H24V33H8L0 25V9Z"/>
+<path transform="translate(132)" d="M0 0H14V20H24V0H38V54H24V33H14V54H0Z"/>
+</g>
+</defs>
+<g transform="matrix(1 0 -.19 1 7 11)">
+<path fill="#04152d" d="M0 5H26L32 -6H383L396 7V53L388 66H21V56H4V49H18V32H0V25H20V12H0Z"/>
+<use href="#core" x="32" y="5" fill="#275680"/><use href="#rush" x="216" y="5" fill="#963e19"/>
+<use href="#core" x="31" fill="url(#ice)"/><use href="#rush" x="215" fill="url(#sun)"/>
+<path fill="url(#sun)" d="M399 7H405V53H399Z"/><path fill="#71ebff" d="M409 7H412V53H409Z"/>
+</g></svg>

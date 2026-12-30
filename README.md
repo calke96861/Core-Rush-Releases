@@ -1,4 +1,4 @@
-<p align="center"><a href="https://calke96861.github.io/Core-Rush-Releases/"><img src="media/rush-alpenglow.png" width="380" alt="Core Rush"></a></p>
+<p align="center"><a href="https://calke96861.github.io/Core-Rush-Releases/"><img src="media/core-rush.svg" width="500" alt="Core Rush"></a></p>
 
 <p align="center"><a href="https://calke96861.github.io/Core-Rush-Releases/"><img src="homepage.svg" width="560" alt="Visit the Core Rush homepage"></a></p>
 
@@ -10,15 +10,27 @@
 <a href="https://calke96861.github.io/Back-It-Up-Releases/"><img width="143" src="games/Back-It-Up-Releases.svg" alt="Back It Up!"></a>
 </p>
 
-# Core Rush
+## Alpine Sprint · New in 0.1.8
 
-Race a ghost on Powder Pass or chain flips and spins in Freestyle. Take a 60-second solo run or challenge a friend on the same phone. [Watch gameplay clips](https://calke96861.github.io/Core-Rush-Releases/#clips).
-
-**Mobile playtest 0.1.7** · Android 8+ ARM64 and iPhone iOS 16+. Physical device testing is pending. The unsigned IPA needs Apple signing and provisioning before installation.
+Ski through the gates and chase a ghost down the mountain. These screenshots show the three courses in the Mac build. [See Alpine Sprint in action](https://calke96861.github.io/Core-Rush-Releases/#preview).
 
 <p align="center">
-<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.1.7/CoreRush-0.1.7-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Signed Android APK"></a>
-<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.1.7/CoreRush-0.1.7-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Unsigned iPhone IPA"></a>
+<img src="media/title-powder.png" width="31%" alt="Powder Pass title screen">
+<img src="media/title-park.png" width="31%" alt="Freestyle title screen">
+<img src="media/ski-home.png" width="31%" alt="Alpine Sprint title screen">
+</p>
+
+<p align="center"><a href="media/rush-ski.png"><img src="media/rush-ski.png" width="280" alt="Alpine Sprint gate counter and race display"></a></p>
+
+## Mobile playtest · Skiing and snowboarding
+
+Thread the gates on Alpine Sprint, race a ghost on Powder Pass or chain flips and spins in Freestyle. Take a 60-second solo run or challenge a friend on the same phone. [Watch gameplay clips](https://calke96861.github.io/Core-Rush-Releases/#clips).
+
+**Mobile playtest 0.1.8** · Android 8+ ARM64 and iPhone iOS 16+. Physical device testing is pending. The unsigned IPA needs Apple signing and provisioning before installation. [Release notes and checksums](https://github.com/calke96861/Core-Rush-Releases/releases/tag/v0.1.8).
+
+<p align="center">
+<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.1.8/CoreRush-0.1.8-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Signed Android APK"></a>
+<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.1.8/CoreRush-0.1.8-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Unsigned iPhone IPA"></a>
 </p>
 
 
