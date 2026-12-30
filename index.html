@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://calke96861.github.io/Core-Rush-Releases/">
-<meta property="og:image" content="https://calke96861.github.io/Core-Rush-Releases/media/rush-alpenglow.png">
+<meta property="og:image" content="https://calke96861.github.io/Core-Rush-Releases/media/trainer.jpg">
 <meta property="og:title" content="Core Rush • Outrun your ghost. Beat your friends.">
 <title>Core Rush 0.1.7 — Snowboard Playtest • Active Entertainment by Explosive Designs Game Studio</title>
 <meta name="description" content="Race a ghost or land a double flip in Core Rush. Watch gameplay and get the Android APK or unsigned iPhone IPA for playtest 0.1.7.">
@@ -99,17 +99,114 @@ nav.edgs-links{max-width:820px;margin:42px auto}
 body footer{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
 body footer img.studio-logo{display:block;width:144px;height:auto;max-width:100%;margin:0 auto;object-fit:contain;border:0;border-radius:0}
 </style>
-<header><strong>Explosive Designs Game Studio</strong><nav aria-label="On this page"><a href="#clips">Gameplay</a><a href="#builds">Downloads</a><a href="#sports">Sports</a></nav></header>
+<link rel="stylesheet" href="trainer.css">
+<header id="top"><strong><a href="./">Explosive Designs Game Studio</a></strong><nav aria-label="On this page"><a href="#play">How to play</a><a href="#clips">Gameplay</a><a href="#builds">Downloads</a><a href="#sports">Sports</a></nav></header>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="rose" x2=".35" y2="1"><stop stop-color="#ffe2df"/><stop offset=".55" stop-color="#fbaeb5"/><stop offset="1" stop-color="#c96178"/></linearGradient>
+<linearGradient id="steel" x2=".8" y2="1"><stop stop-color="#d5eafc"/><stop offset=".5" stop-color="#8fa9c6"/><stop offset="1" stop-color="#41557c"/></linearGradient>
+<linearGradient id="rubber" x2=".3" y2="1"><stop stop-color="#536780"/><stop offset="1" stop-color="#101c34"/></linearGradient>
+<linearGradient id="teal" x2=".3" y2="1"><stop stop-color="#a4f8fa"/><stop offset="1" stop-color="#278bba"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#3c79bc"/><stop offset=".46" stop-color="#ffc392"/><stop offset=".47" stop-color="#fff"/><stop offset="1" stop-color="#b3d6ff"/></linearGradient>
+<g id="handset">
+<rect x="-17" y="-31" width="34" height="62" rx="6" fill="#0b1323" stroke="#aac8da" stroke-width="2"/>
+<rect x="-13.8" y="-27" width="27.6" height="54" rx="3" fill="url(#glass)"/>
+<path d="M-14 5L-6-10 0-3 8-14 14 3" fill="#456eac"/>
+<path d="M-10 18L8 22" stroke="#243554" stroke-width="3"/><path d="M-5 17L1 13 -2 8M1 13L6 19" stroke="#0a4451" stroke-width="3" fill="none"/>
+<path d="M-4 3L0 10" stroke="#f74312" stroke-width="6"/><circle cx="-5" cy="0" r="3" fill="#141f34"/>
+</g>
+<g id="dome"><path d="M-105 4C-97 91 97 91 105 4" fill="url(#steel)"/><path d="M-83 22Q-76 46-47 56M-61 22Q-55 52-29 62M83 22Q76 46 47 56M61 22Q55 52 29 62" fill="none" stroke="#415776" opacity=".6" stroke-width="3"/></g>
+<g id="pad"><path d="M-35-19Q-79-17-98 2Q-104 22-47 30Q-28 31-27 23L-24-12Q-24-19-35-19" fill="#14233c"/><path d="M-35-23Q-79-21-98-2Q-104 18-47 26Q-28 27-27 19L-24-16Q-24-23-35-23" fill="url(#rubber)"/></g>
+<g id="grip"><ellipse cy="-23" rx="10" ry="5" fill="#ad5368"/><rect x="-8" y="-66" width="16" height="44" rx="6" fill="url(#rubber)"/><path d="M-4-59V-29" stroke="#65738b" stroke-width="2"/><ellipse cy="-65" rx="8" ry="3.5" fill="url(#rose)"/></g>
+<g id="mount"><use href="#handset" y="-51"/><path d="M-24-39h7v13h34v-13h7v21h-48Z" fill="#1e3451" stroke="#ffcfca" stroke-width="2"/><path d="M-12-18h24l6 7h-36Z" fill="#bd536c"/></g>
+<g id="deck"><ellipse cy="6" rx="118" ry="39" fill="#bd627d"/><ellipse rx="118" ry="39" fill="url(#rose)" stroke="#ffcccf" stroke-width="2"/><use href="#pad"/><use href="#pad" transform="scale(-1 1)"/><use href="#grip" x="-56"/><use href="#grip" x="56"/><use href="#mount"/></g>
+<g id="trainer"><use href="#dome"/><use href="#deck"/></g>
+<g id="board"><ellipse cy="5" rx="106" ry="35" fill="#255681"/><ellipse rx="106" ry="35" fill="url(#teal)"/><ellipse rx="92" ry="29" fill="url(#rubber)"/><path d="M-65 0h130M-50 10h100M-50-10h100" stroke="#627897" stroke-width="3"/></g>
+<g id="pivot"><ellipse cy="48" rx="104" ry="20" fill="#243352"/><ellipse cy="44" rx="104" ry="19" fill="url(#steel)"/><ellipse cy="31" rx="36" ry="27" fill="url(#rubber)"/><use href="#deck"/></g>
+<g id="wobble"><ellipse cy="23" rx="39" ry="32" fill="url(#steel)"/><use href="#board"/></g>
+<g id="rocker"><path d="M-79-1Q-55 97 78 7" fill="url(#steel)"/><path d="M-112-18L77-22 112 23-77 34Z" fill="#19537a"/><path d="M-112-25L77-29 112 16-77 27Z" fill="url(#teal)"/><path d="M-86-20L-27-21-15 14-61 17ZM14-22L63-23 88 10 33 13" fill="url(#rubber)"/><use href="#grip" x="-67"/><use href="#grip" x="40"/></g>
+<path id="coil" d="M-12 6q45 3 13 11t0 12t0 13t0 11" fill="none" stroke="#ffae5e" stroke-width="7"/>
+<g id="springs"><use href="#board" y="46"/><use href="#coil" x="-65" y="-8"/><use href="#coil" x="65" y="-8"/><use href="#coil"/><use href="#board" y="-13"/></g>
+<g id="cushion"><rect x="-104" y="-10" width="208" height="68" rx="34" fill="url(#steel)"/><ellipse cy="26" rx="103" ry="26" fill="none" stroke="#496589" stroke-width="3"/><use href="#board"/></g>
+<g id="display"><rect x="-63" y="-46" width="126" height="80" rx="6" fill="#081831" stroke="#9ab8d5" stroke-width="4"/><path d="M-53 22L-12-32 6 1 24-23 52 22Z" fill="url(#teal)"/><path d="M0 36v13m-30 0h60" stroke="#9ab8d5" stroke-width="6"/></g>
+</defs></svg>
 <main>
 <section class="hero">
 <div class="copy">
 <small>Active entertainment · Playtest 0.1.7</small>
 <h1>Core <em>Rush</em></h1>
 <h2>Your body is the controller.</h2>
-<p>Chase a ghost through the pines or throw a double backflip under the lights. You’ve got 60 seconds. Then pass the phone and see who can beat you.</p>
-<div class="actions"><a class="link" href="#builds">Get the playtest ↓</a><a href="#clips">Watch clips ▶</a></div>
+<p class="tagline">Lean. Steer. Accelerate. Survive.</p>
+<p>Mount your phone on a tilting plank trainer. Lean to carve through the pines, then pass the phone to a friend. You get 60 seconds each.</p>
+<div class="actions"><a class="link" href="#play">Try the controls ↓</a><a href="#builds">Install guide ↓</a></div>
 </div>
-<figure><img src="media/rush-alpenglow.png" alt="Vermilion-jacketed rider carving through powder above a mountain valley at sunset."><figcaption>Powder Pass · Mac gameplay</figcaption></figure>
+<figure><img src="media/trainer.jpg" width="1536" height="1024" fetchpriority="high" alt="An adult in a forearm plank holds both grips of a pink trainer, watching a snowboarder on a phone mounted between the grips. The gray dome rests on a mat."><figcaption>Setup illustration · Physical testing pending</figcaption></figure>
+</section>
+<section id="play">
+<div class="heading"><div><small>Phone tilt · On the snow</small><h2>How to play</h2></div><a href="#gear">Check your trainer ↓</a></div>
+<ol class="steps">
+<li><strong>Secure the phone</strong>Secure it between the grips, screen facing you. Look straight at the phone without turning your head. The phone must tilt with the deck.</li>
+<li><strong>Find your center</strong>Check that Input shows tilt. Tap Calibrate, rest both forearms on the pads and hold the grips. Stay steady until neutral locks.</li>
+<li><strong>Start your run</strong>Tap Start. Use small movements to steer. Recalibrate each time you retry or switch riders.</li>
+</ol>
+<div class="lesson" data-move="center">
+<div class="scene">
+<svg role="img" aria-label="Trainer and phone moving together beside a snowboarder on the trail" viewBox="0 0 600 282">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#536dbc"/><stop offset=".47" stop-color="#ffad8c"/><stop offset="1" stop-color="#ffe1bc"/></linearGradient>
+<linearGradient id="snow" x2=".2" y2="1"><stop stop-color="#849ed3"/><stop offset="1" stop-color="#e1eaff"/></linearGradient>
+<g id="fir"><path d="M0-87L-15-49H-9L-25-21H-17L-32 0H31L16-21H24L10-49H15Z" fill="#163459"/><path d="M0-87L-15-49L1-60L13-53ZM-8-48L-25-21L0-34L20-26ZM-17-18L-32 0L-2-14L22-7Z" fill="#d6e8ff"/></g>
+<clipPath id="trail"><path d="M318 0H600V282H266Z"/></clipPath>
+</defs>
+<path fill="#142d4d" d="M0 0h600v282H0z"/>
+<path d="M0 204L299 178V282H0" fill="#0b213c"/>
+<ellipse cx="144" cy="222" rx="92" ry="11" fill="#061328"/>
+<g transform="translate(144 155)"><g id="tilter"><use href="#trainer"/></g></g>
+<g clip-path="url(#trail)">
+<path fill="url(#sky)" d="M255 0H600V282H255Z"/>
+<circle cx="544" cy="48" r="27" fill="#ffdfba"/>
+<path fill="#536497" d="M256 127L354 37 395 70 459 17 529 94 598 43 610 144Z"/>
+<path fill="#ffe0d9" d="M316 72L354 37 395 70 357 53 342 67 345 56ZM395 70L459 17 515 79 468 48 450 67 457 40 427 63Z"/>
+<path fill="url(#snow)" d="M248 81Q400 130 610 96V289H248Z"/>
+<path d="M412 109Q567 125 448 152T312 298H521Q384 223 499 166T412 109" fill="#f8e5da" opacity=".58"/>
+<use href="#fir" x="341" y="122"/><use href="#fir" x="565" y="131"/><use href="#fir" transform="translate(380 118) scale(.55)"/><use href="#fir" transform="translate(313 177) scale(1.54)"/><use href="#fir" transform="translate(605 200) scale(1.78)"/>
+<g transform="translate(445 220)">
+<g id="carver">
+<ellipse rx="51" ry="7" fill="#446299" opacity=".36"/>
+<g id="deck-turn"><path d="M-48-14Q-59-6-42-1L40 10Q54 10 51 0L46-3Z" fill="#142344"/><path d="M30-5L49-3Q56 7 43 8L29 6Z" fill="#ff7633"/></g>
+<g id="stance" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-22-9L-9-26 -11-42 13-32 20-5" fill="none" stroke="#104357" stroke-width="16"/>
+<path d="M-15-68L-42-42M3-68L35-50" stroke="#bd381b" stroke-width="12"/>
+<path d="M-25-39L-27-67Q-6-88 10-68L7-38Z" fill="#ff5922"/>
+<rect x="-20" y="-71" width="21" height="28" rx="6" fill="#1d3651"/><path d="M-15-64v12m11-12v12" stroke="#87b4ca" stroke-width="2"/>
+<circle cx="-9" cy="-86" r="14" fill="#101e34"/><path d="M-21-85L3-87" stroke="#b2d7ee" stroke-width="4"/>
+</g></g></g>
+</g>
+</svg>
+<div class="scene-label" aria-hidden="true"><b>Phone + deck</b><b id="response">Cruise</b></div>
+</div>
+<div class="moves"><div class="intro"><strong>Choose a movement</strong><button id="cycle" hidden type="button">Play demo</button></div>
+<button class="move" data-key="left" type="button" aria-pressed="false"><span aria-hidden="true">←</span>Lean left<b>Steer left</b></button>
+<button class="move" data-key="right" type="button" aria-pressed="false"><span aria-hidden="true">→</span>Lean right<b>Steer right</b></button>
+<button class="move" data-key="forward" type="button" aria-pressed="false"><span aria-hidden="true">↑</span>Lean forward<b>Accelerate</b></button>
+<button class="move" data-key="back" type="button" aria-pressed="false"><span aria-hidden="true">↓</span>Lean back<b>Brake</b></button>
+<button class="move" data-key="center" type="button" aria-pressed="true"><span aria-hidden="true">◎</span>Center<b>Cruise</b></button>
+</div></div>
+<p class="note"><strong>Center keeps you moving.</strong> Braking slows you down. To stop play, tap Pause. This illustration shows intended directions. Check your mount’s response before a run. You can also select keys / drag and play by touch.</p>
+</section>
+<section id="gear">
+<div class="heading"><h2>What you’ll need</h2></div>
+<ul class="kit"><li><svg aria-hidden="true" viewBox="-135 -92 270 176"><use href="#trainer"/></svg><b>Tilting trainer</b>Designed for your position</li><li><svg aria-hidden="true" viewBox="-42 -42 84 84"><use href="#handset"/></svg><b>Smartphone</b>Android or iPhone playtest</li><li><svg aria-hidden="true" viewBox="-47 -93 94 94"><use href="#mount"/></svg><b>Secure cradle</b>Fixed to the moving deck</li><li><svg aria-hidden="true" viewBox="-84 -72 168 144"><use href="#display"/></svg><b>Optional TV</b>Planned · Play on the phone</li></ul>
+<div class="heading"><h2>Bring your own balance trainer</h2></div>
+<p class="note">No trainer has been physically verified with Core Rush yet. These estimates depend on the mount and the directions the deck can tilt. Never stand on a forearm trainer.</p>
+<div class="lineup"><article class="wide"><svg aria-hidden="true" viewBox="-135 -92 270 176"><use href="#trainer"/></svg><div><h3>Half-dome plank trainer</h3><strong>Expected compatibility</strong><p>Two-axis tilt and a fixed center cradle match the intended setup.</p></div></article>
+<article class="wide"><svg aria-hidden="true" viewBox="-135 -92 270 176"><use href="#pivot"/></svg><div><h3>Multidirectional core trainer</h3><strong>Expected compatibility</strong><p>Look for independent forward and sideways motion with a fixed phone holder.</p></div></article>
+<article class="compact"><svg aria-hidden="true" viewBox="-135 -92 270 176"><use href="#wobble"/></svg><div><h3>Circular wobble board</h3><strong>Requires additional testing</strong><p>A secure mounting position clear of feet is unverified.</p></div></article>
+<article class="compact"><svg aria-hidden="true" viewBox="-135 -92 270 176"><use href="#rocker"/></svg><div><h3>Rocker plank board</h3><strong>Planned support</strong><p>Sideways-only tilt needs speed assistance for full control.</p></div></article>
+<article class="compact"><svg aria-hidden="true" viewBox="-135 -92 270 176"><use href="#springs"/></svg><div><h3>Spring-loaded platform</h3><strong>Requires additional testing</strong><p>Return motion and sensor stability need checks.</p></div></article>
+<article class="compact"><svg aria-hidden="true" viewBox="-135 -92 270 176"><use href="#cushion"/></svg><div><h3>Air-cushion board</h3><strong>Requires additional testing</strong><p>Deck flex and cradle stability need checks.</p></div></article>
+</div>
+<p class="safety">Use compatible equipment according to its manufacturer's instructions. Secure your smartphone before playing and maintain a clear exercise area. Stay within your comfortable range of movement.</p>
 </section>
 <section id="clips">
 <div class="heading"><div><small>Two snowboard courses</small><h2>Watch a run</h2></div><p>Scripted Mac gameplay · 0.1.7 · Silent clips</p></div>
@@ -119,13 +216,14 @@ body footer img.studio-logo{display:block;width:144px;height:auto;max-width:100%
 <article><video controls playsinline preload="none" poster="media/rush-wipeout.png" aria-label="Find your balance"><source src="media/wipeout.mp4" type="video/mp4"><a href="media/wipeout.mp4">Open clip</a></video><h3>Find your balance</h3><p>Return to center before touchdown. A late recovery earns 70%. A wipeout costs speed and scores zero for that jump.</p></article>
 </div></section>
 <section class="split" id="duel">
-<article><a href="media/rush-medium.png"><img src="media/rush-medium.png" loading="lazy" alt="Rider lined up with a medium jump in the dusk park"></a><div><small>How to play</small><h3>Lean into it</h3><p>Calibrate in a neutral position. Tilt left or right to carve, forward to tuck and back to brake. In the air, tilt forward or back to flip and sideways to spin. You can also drag on screen.</p></div></article>
+<article><a href="media/rush-medium.png"><img src="media/rush-medium.png" loading="lazy" alt="Rider lined up with a medium jump in the dusk park"></a><div><small>Freestyle</small><h3>Go airborne</h3><p>Line up with the ramp. Once airborne, tilt forward or back for a flip, or sideways for a spin. Center before landing.</p></div></article>
 <article><a href="media/rush-park-result.png"><img src="media/rush-park-result.png" loading="lazy" alt="Freestyle duel result with 3,350 points against 550"></a><div><small>Solo or local duel</small><h3>One phone, two riders</h3><p>Take turns on the same course. Recalibrate between riders. The longest run wins on Powder Pass. In Freestyle, the highest trick score wins.</p></div></article>
 </section>
 <section id="builds">
-<div class="heading"><div><small>Early access · Version 0.1.7</small><h2>Mobile playtest</h2></div></div>
+<div class="heading"><div><small>Early access · Version 0.1.7</small><h2>Install the playtest</h2></div><a href="https://github.com/calke96861/Core-Rush-Releases/releases/tag/v0.1.7">Release notes ↗</a></div>
+<p class="note">Choose your phone below. Install the game before mounting it, then open Core Rush and select a course and difficulty.</p>
 <div class="downloads">
-<article><h3>Android APK</h3><p>Signed playtest for 64-bit ARM phones running Android 8 or later. Download the APK and open it on your phone.</p><a class="link" href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.1.7/CoreRush-0.1.7-arm64.apk">Download APK · 18.5 MB</a></article>
+<article><h3>Android APK</h3><p>Signed playtest for 64-bit ARM phones running Android 8 or later. Download the APK, open it on your phone and follow the Android installation prompts.</p><a class="link" href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.1.7/CoreRush-0.1.7-arm64.apk">Download APK · 18.5 MB</a></article>
 <article><h3>iPhone IPA · Unsigned</h3><p>For testers with their own Apple signing setup. This iOS 16+ build requires signing and provisioning before installation. It won’t install directly from Safari.</p><a class="link" href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.1.7/CoreRush-0.1.7-unsigned.ipa">Unsigned IPA · 16.1 MB</a></article>
 </div>
 <p class="note">These builds haven’t been tested on physical phones or a mounted balance board yet. <a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.1.7/SHA256SUMS.txt">Verify file checksums</a></p>
@@ -158,5 +256,6 @@ for(const clip of document.querySelectorAll('video')) clip.addEventListener('pla
 
 </div></nav>
 
-<footer><a href="#sports">Explore the sports ↑</a><div><img class="studio-logo" src="https://raw.githubusercontent.com/calke96861/Potato-Panic-Releases/main/show/explosive-designs.png" width="144" alt="Explosive Designs Game Studio"><br><strong>EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em>Serious about having fun.</em></div></footer>
+<script src="trainer.js"></script>
+<footer><a href="#top">Core Rush home ↑</a><a href="#sports">Explore the sports ↑</a><div><img class="studio-logo" src="https://raw.githubusercontent.com/calke96861/Potato-Panic-Releases/main/show/explosive-designs.png" width="144" alt="Explosive Designs Game Studio"><br><strong>EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em>Serious about having fun.</em></div></footer>
 </html>
