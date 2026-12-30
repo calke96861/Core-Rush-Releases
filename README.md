@@ -15,8 +15,8 @@
 Ski through the gates and chase a ghost down the mountain. These Mac captures show Powder Pass and Alpine Sprint side by side. [See the courses](https://calke96861.github.io/Core-Rush-Releases/#preview).
 
 <p align="center">
-<a href="01-Powder-Pass.jpg"><img src="01-Powder-Pass.jpg" width="48%" alt="Powder Pass snowboarding"></a>
-<a href="02-Alpine-Sprint.jpg"><img src="02-Alpine-Sprint.jpg" width="48%" alt="Alpine Sprint skiing"></a>
+<a href="media/rush-carve.png"><img src="media/rush-carve.png" width="48%" alt="Powder Pass snowboarding"></a>
+<a href="media/rush-ski.png"><img src="media/rush-ski.png" width="48%" alt="Alpine Sprint skiing"></a>
 </p>
 
 <details>
