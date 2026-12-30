@@ -1,4 +1,4 @@
-<p align="center"><a href="https://calke96861.github.io/Core-Rush-Releases/"><img src="01-Powder-Pass.jpg" width="100%" alt="Core Rush"></a></p>
+<p align="center"><a href="https://calke96861.github.io/Core-Rush-Releases/"><img src="media/rush-alpenglow.png" width="380" alt="Core Rush"></a></p>
 
 <p align="center"><a href="https://calke96861.github.io/Core-Rush-Releases/"><img src="homepage.svg" width="560" alt="Visit the Core Rush homepage"></a></p>
 
@@ -12,13 +12,13 @@
 
 # Core Rush
 
-Race your ghost down Powder Pass. One phone, two riders, farthest wins.
+Race a ghost on Powder Pass or chain flips and spins in Freestyle. Take a 60-second solo run or challenge a friend on the same phone. [Watch gameplay clips](https://calke96861.github.io/Core-Rush-Releases/#clips).
 
-**Coming soon · iPhone and Android**
+**Mobile playtest 0.1.7** · Android 8+ ARM64 and iPhone iOS 16+. Physical device testing is pending. The unsigned IPA needs Apple signing and provisioning before installation.
 
 <p align="center">
-<img src="mobile-apk.svg" width="46%" alt="Android APK — Coming soon">
-<img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Coming soon">
+<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.1.7/CoreRush-0.1.7-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Signed Android APK"></a>
+<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.1.7/CoreRush-0.1.7-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Unsigned iPhone IPA"></a>
 </p>
 
 
