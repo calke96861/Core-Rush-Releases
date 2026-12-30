@@ -109,10 +109,13 @@ body footer img.studio-logo{display:block;width:144px;height:auto;max-width:100%
 .preview img{height:auto;border-radius:10px}
 .preview figcaption{margin-top:10px;color:var(--ice)}
 .preview a{display:block}
+#sports figcaption span{color:var(--fine);font-weight:400;font-size:.9em}
+#sports .grid img{aspect-ratio:9/16}
+#sports a:focus-visible img{outline:3px solid var(--ice)}
 #preview .heading p{max-width:44ch}
 @media(max-width:760px){.preview{grid-template-columns:repeat(2,minmax(0,1fr))}.preview figcaption{font-size:.72rem}}
 </style>
-<header id="top"><strong><a href="./">Explosive Designs Game Studio</a></strong><nav aria-label="On this page"><a href="#play">How to play</a><a href="#preview">Gameplay</a><a href="#builds">Downloads</a><a href="#sports">Concepts</a></nav></header>
+<header id="top"><strong><a href="./">Explosive Designs Game Studio</a></strong><nav aria-label="On this page"><a href="#play">How to play</a><a href="#preview">Gameplay</a><a href="#builds">Downloads</a><a href="#sports">Sports</a></nav></header>
 <svg aria-hidden="true" width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <linearGradient id="rose" x2=".35" y2="1"><stop stop-color="#ffe2df"/><stop offset=".55" stop-color="#fbaeb5"/><stop offset="1" stop-color="#c96178"/></linearGradient>
@@ -259,14 +262,23 @@ body footer img.studio-logo{display:block;width:144px;height:auto;max-width:100%
 <p class="note">These builds haven’t been tested on physical phones or a mounted balance board yet. <a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.1.8/SHA256SUMS.txt">Verify file checksums</a></p>
 </section>
 <section id="sports">
-<div class="heading"><div><small>Future sports · Concept art only</small><h2>Concept gallery</h2></div><p>These six illustrations explore ideas for future sports. <a href="#preview">See playable courses ↑</a></p></div>
+<div class="heading"><div><small>Concept art</small><h2>Sports lineup</h2></div><p>Explore the original illustrations and the ideas behind each course. <a href="#preview">See actual gameplay ↑</a></p></div>
+<h3>Snow &amp; dirt</h3>
+<p class="note">Snowboarding and skiing are in the mobile playtest. Both mountainboard courses are in development.</p>
+<div class="preview">
+<figure><a href="01-Powder-Pass.jpg"><img loading="lazy" src="01-Powder-Pass.jpg" alt="Snowboarder carving on Powder Pass"></a><figcaption>Snowboard<br><span>Powder Pass</span></figcaption></figure>
+<figure><a href="02-Alpine-Sprint.jpg"><img loading="lazy" src="02-Alpine-Sprint.jpg" alt="Skier approaching the gates on Alpine Sprint"></a><figcaption>Alpine ski<br><span>Alpine Sprint</span></figcaption></figure>
+<figure><a href="09-Volt-Park.jpg"><img loading="lazy" src="09-Volt-Park.jpg" alt="Rider carving the sunset pump track at Volt Park"></a><figcaption>Electric mountainboard<br><span>Volt Park</span></figcaption></figure>
+<figure><a href="10-Ridgeline-Run.jpg"><img loading="lazy" src="10-Ridgeline-Run.jpg" alt="Rider jumping a forest double on Ridgeline Run"></a><figcaption>Gravity mountainboard<br><span>Ridgeline Run</span></figcaption></figure>
+</div>
+<h3 style="margin:2em 0 1em">Future sports</h3>
 <div class="grid">
-<figure><img loading="lazy" src="03-Swiss-Switchbacks.jpg" alt="Swiss Switchbacks"><figcaption>Longboard</figcaption></figure>
-<figure><img loading="lazy" src="04-Glasswater-Point.jpg" alt="Glasswater Point"><figcaption>Surf</figcaption></figure>
-<figure><img loading="lazy" src="05-Thunder-Oval.jpg" alt="Thunder Oval"><figcaption>Stock car</figcaption></figure>
-<figure><img loading="lazy" src="06-Coastal-Pass.jpg" alt="Coastal Pass"><figcaption>Superbike</figcaption></figure>
-<figure><img loading="lazy" src="07-Red-Clay.jpg" alt="Red Clay"><figcaption>Dirt bike</figcaption></figure>
-<figure><img loading="lazy" src="08-Alpine-Drop.jpg" alt="Alpine Drop"><figcaption>Mountain bike</figcaption></figure>
+<figure><a href="03-Swiss-Switchbacks.jpg"><img loading="lazy" src="03-Swiss-Switchbacks.jpg" alt="Swiss Switchbacks"></a><figcaption>Longboard<br><span>Swiss Switchbacks</span></figcaption></figure>
+<figure><a href="04-Glasswater-Point.jpg"><img loading="lazy" src="04-Glasswater-Point.jpg" alt="Glasswater Point"></a><figcaption>Surf<br><span>Glasswater Point</span></figcaption></figure>
+<figure><a href="05-Thunder-Oval.jpg"><img loading="lazy" src="05-Thunder-Oval.jpg" alt="Thunder Oval"></a><figcaption>Stock car<br><span>Thunder Oval</span></figcaption></figure>
+<figure><a href="06-Coastal-Pass.jpg"><img loading="lazy" src="06-Coastal-Pass.jpg" alt="Coastal Pass"></a><figcaption>Superbike<br><span>Coastal Pass</span></figcaption></figure>
+<figure><a href="07-Red-Clay.jpg"><img loading="lazy" src="07-Red-Clay.jpg" alt="Red Clay"></a><figcaption>Dirt bike<br><span>Red Clay</span></figcaption></figure>
+<figure><a href="08-Alpine-Drop.jpg"><img loading="lazy" src="08-Alpine-Drop.jpg" alt="Alpine Drop"></a><figcaption>Mountain bike<br><span>Alpine Drop</span></figcaption></figure>
 </div></section></main>
 <script>
 for(const clip of document.querySelectorAll('video')) clip.addEventListener('play',()=>{
