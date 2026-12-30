@@ -10,9 +10,9 @@
 <a href="https://calke96861.github.io/Back-It-Up-Releases/"><img width="143" src="games/Back-It-Up-Releases.svg" alt="Back It Up!"></a>
 </p>
 
-Gameplay images below come from scripted runs on Mac.
+**Playtest 0.2.3** · Choose **Start Solo** or **Start Duel**, then [**Start Run**](media/ski-setup.png). Hold still for automatic tilt calibration or tap **Input** to use drag. Gameplay images below come from scripted runs on Mac.
 
-## Snowboarding and skiing · 0.2.2
+## Snowboarding and skiing · 0.2.3
 
 Ski through the gates and chase a ghost down the mountain. [See the courses](https://calke96861.github.io/Core-Rush-Releases/#preview).
 
@@ -30,7 +30,7 @@ Ski through the gates and chase a ghost down the mountain. [See the courses](htt
 </p>
 </details>
 
-## Mountainboarding · Mobile 0.2.2
+## Mountainboarding · Mobile 0.2.3
 
 Ride the electric pump track at **Volt Park** or carry downhill speed over doubles on **Ridgeline Run**. Choose Mountainboard, then Electric or Gravity. Both courses are in the mobile playtest. [See mountainboard gameplay](https://calke96861.github.io/Core-Rush-Releases/#mountainboard).
 
@@ -62,11 +62,11 @@ Start Solo with ghosts off. After finishing, choose **Race last run** or pick on
 
 Race on snow or dirt for distance, or chain flips and spins for points in Freestyle. Take a 60-second solo run or challenge a friend on the same phone. [Watch gameplay clips](https://calke96861.github.io/Core-Rush-Releases/#clips).
 
-**Mobile playtest 0.2.2** · Android 8+ ARM64 and iPhone iOS 16+. Physical device testing is pending. The unsigned IPA needs Apple signing and provisioning before installation. [Release notes and checksums](https://github.com/calke96861/Core-Rush-Releases/releases/tag/v0.2.2).
+**Mobile playtest 0.2.3** · Android 8+ ARM64 and iPhone iOS 16+. Physical device testing is pending. The unsigned IPA needs Apple signing and provisioning before installation. [Release notes and checksums](https://github.com/calke96861/Core-Rush-Releases/releases/tag/v0.2.3).
 
 <p align="center">
-<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.2.2/CoreRush-0.2.2-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Signed Android APK"></a>
-<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.2.2/CoreRush-0.2.2-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Unsigned iPhone IPA"></a>
+<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.2.3/CoreRush-0.2.3-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Signed Android APK"></a>
+<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.2.3/CoreRush-0.2.3-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Unsigned iPhone IPA"></a>
 </p>
 
 
