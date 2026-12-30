@@ -10,9 +10,11 @@
 <a href="https://calke96861.github.io/Back-It-Up-Releases/"><img width="143" src="games/Back-It-Up-Releases.svg" alt="Back It Up!"></a>
 </p>
 
-## Snowboarding and skiing · 0.1.8
+Gameplay images below come from scripted runs on Mac.
 
-Ski through the gates and chase a ghost down the mountain. These Mac captures show Powder Pass and Alpine Sprint side by side. [See the courses](https://calke96861.github.io/Core-Rush-Releases/#preview).
+## Snowboarding and skiing · 0.2.1
+
+Ski through the gates and chase a ghost down the mountain. [See the courses](https://calke96861.github.io/Core-Rush-Releases/#preview).
 
 <p align="center">
 <a href="media/rush-carve.png"><img src="media/rush-carve.png" width="48%" alt="Powder Pass snowboarding"></a>
@@ -28,24 +30,32 @@ Ski through the gates and chase a ghost down the mountain. These Mac captures sh
 </p>
 </details>
 
-## Mountainboarding · Mac 0.2.1
+## Mountainboarding · Mobile 0.2.1
 
-Ride the electric pump track at **Volt Park** or carry downhill speed over doubles on **Ridgeline Run**. Both courses are playable in the internal Mac build. [See mountainboard gameplay](https://calke96861.github.io/Core-Rush-Releases/#mountainboard).
+Ride the electric pump track at **Volt Park** or carry downhill speed over doubles on **Ridgeline Run**. Choose Mountainboard, then Electric or Gravity. Both courses are in the mobile playtest. [See mountainboard gameplay](https://calke96861.github.io/Core-Rush-Releases/#mountainboard).
 
 <p align="center">
 <a href="media/Electric-ride.png"><img src="media/Electric-ride.png" width="48%" alt="Volt Park electric mountainboarding"></a>
 <a href="media/Gravity-air.png"><img src="media/Gravity-air.png" width="48%" alt="Ridgeline Run gravity mountainboarding"></a>
 </p>
 
-## Mobile playtest · Skiing and snowboarding
+<details>
+<summary>View the mountainboard menus</summary>
+<p align="center">
+<img src="media/Electric-home.png" width="48%" alt="Electric selected for Volt Park">
+<img src="media/Gravity-home.png" width="48%" alt="Gravity selected for Ridgeline Run">
+</p>
+</details>
 
-Thread the gates on Alpine Sprint, race a ghost on Powder Pass or chain flips and spins in Freestyle. Take a 60-second solo run or challenge a friend on the same phone. [Watch gameplay clips](https://calke96861.github.io/Core-Rush-Releases/#clips).
+## Mobile playtest · All five courses
 
-**Mobile playtest 0.1.8** · Android 8+ ARM64 and iPhone iOS 16+. Physical device testing is pending. The unsigned IPA needs Apple signing and provisioning before installation. [Release notes and checksums](https://github.com/calke96861/Core-Rush-Releases/releases/tag/v0.1.8).
+Race on snow or dirt for distance, or chain flips and spins for points in Freestyle. Take a 60-second solo run or challenge a friend on the same phone. [Watch gameplay clips](https://calke96861.github.io/Core-Rush-Releases/#clips).
+
+**Mobile playtest 0.2.1** · Android 8+ ARM64 and iPhone iOS 16+. Physical device testing is pending. The unsigned IPA needs Apple signing and provisioning before installation. [Release notes and checksums](https://github.com/calke96861/Core-Rush-Releases/releases/tag/v0.2.1).
 
 <p align="center">
-<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.1.8/CoreRush-0.1.8-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Signed Android APK"></a>
-<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.1.8/CoreRush-0.1.8-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Unsigned iPhone IPA"></a>
+<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.2.1/CoreRush-0.2.1-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Signed Android APK"></a>
+<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.2.1/CoreRush-0.2.1-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Unsigned iPhone IPA"></a>
 </p>
 
 
