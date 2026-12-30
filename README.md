@@ -20,13 +20,22 @@ Ski through the gates and chase a ghost down the mountain. These Mac captures sh
 </p>
 
 <details>
-<summary>View all three course menus</summary>
+<summary>View the three snow course menus</summary>
 <p align="center">
 <img src="media/title-powder.png" width="32%" alt="Powder Pass title screen">
 <img src="media/ski-home.png" width="32%" alt="Alpine Sprint title screen">
 <img src="media/title-park.png" width="32%" alt="Freestyle title screen">
 </p>
 </details>
+
+## Mountainboarding · Mac 0.2.1
+
+Ride the electric pump track at **Volt Park** or carry downhill speed over doubles on **Ridgeline Run**. Both courses are playable in the internal Mac build. [See mountainboard gameplay](https://calke96861.github.io/Core-Rush-Releases/#mountainboard).
+
+<p align="center">
+<a href="media/Electric-ride.png"><img src="media/Electric-ride.png" width="48%" alt="Volt Park electric mountainboarding"></a>
+<a href="media/Gravity-air.png"><img src="media/Gravity-air.png" width="48%" alt="Ridgeline Run gravity mountainboarding"></a>
+</p>
 
 ## Mobile playtest · Skiing and snowboarding
 
