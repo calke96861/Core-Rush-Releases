@@ -10,17 +10,23 @@
 <a href="https://calke96861.github.io/Back-It-Up-Releases/"><img width="143" src="games/Back-It-Up-Releases.svg" alt="Back It Up!"></a>
 </p>
 
-## Alpine Sprint · New in 0.1.8
+## Snowboarding and skiing · 0.1.8
 
-Ski through the gates and chase a ghost down the mountain. These screenshots show the three courses in the Mac build. [See Alpine Sprint in action](https://calke96861.github.io/Core-Rush-Releases/#preview).
+Ski through the gates and chase a ghost down the mountain. These Mac captures show Powder Pass and Alpine Sprint side by side. [See the courses](https://calke96861.github.io/Core-Rush-Releases/#preview).
 
 <p align="center">
-<img src="media/title-powder.png" width="31%" alt="Powder Pass title screen">
-<img src="media/title-park.png" width="31%" alt="Freestyle title screen">
-<img src="media/ski-home.png" width="31%" alt="Alpine Sprint title screen">
+<a href="01-Powder-Pass.jpg"><img src="01-Powder-Pass.jpg" width="48%" alt="Powder Pass snowboarding"></a>
+<a href="02-Alpine-Sprint.jpg"><img src="02-Alpine-Sprint.jpg" width="48%" alt="Alpine Sprint skiing"></a>
 </p>
 
-<p align="center"><a href="media/rush-ski.png"><img src="media/rush-ski.png" width="280" alt="Alpine Sprint gate counter and race display"></a></p>
+<details>
+<summary>View all three course menus</summary>
+<p align="center">
+<img src="media/title-powder.png" width="32%" alt="Powder Pass title screen">
+<img src="media/ski-home.png" width="32%" alt="Alpine Sprint title screen">
+<img src="media/title-park.png" width="32%" alt="Freestyle title screen">
+</p>
+</details>
 
 ## Mobile playtest · Skiing and snowboarding
 
