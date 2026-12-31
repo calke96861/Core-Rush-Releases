@@ -18,7 +18,7 @@ Tuck on the straights, air brake before a bend and slide through the turn. [Watc
 
 ## Six ways to ride
 
-Choose Powder Pass, Speed Run, Freestyle, Alpine Sprint, Ridgeline Run or Apex Drop. Tap **Start Solo** or **Start Duel**, then **Start Run**. [Browse the gameplay gallery](https://calke96861.github.io/Core-Rush-Releases/#preview). Screenshots and video come from scripted Mac playtests.
+Choose Powder Pass, Speed Run, Freestyle, Alpine Sprint, Ridgeline Run or Apex Drop. Tap **Start Solo** or **Start Duel**, then **Start Run**. [Browse the gameplay gallery](https://calke96861.github.io/Core-Rush-Releases/#preview). Screenshots and video come from scripted Mac playtests. [View the six course illustrations](https://calke96861.github.io/Core-Rush-Releases/#sports).
 
 <p align="center"><img src="media/024/Powder-Pass.png" width="31%" alt="Powder Pass"> <img src="media/024/Alpine-Sprint.png" width="31%" alt="Alpine Sprint"> <img src="media/024/Takeoff.png" width="31%" alt="Ridgeline Run"></p>
 
