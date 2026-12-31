@@ -10,7 +10,7 @@
 <a href="https://calke96861.github.io/Back-It-Up-Releases/"><img width="143" src="games/Back-It-Up-Releases.svg" alt="Back It Up!"></a>
 </p>
 
-## 0.2.4 preview · Apex Drop · Downhill skateboarding
+## 0.2.4 · Apex Drop · Downhill skateboarding
 
 Tuck on the straights, air brake before a bend and slide through the turn. [Watch the run](https://calke96861.github.io/Core-Rush-Releases/#clips).
 
@@ -22,11 +22,11 @@ Choose Powder Pass, Speed Run, Freestyle, Alpine Sprint, Ridgeline Run or Apex D
 
 <p align="center"><img src="media/024/Powder-Pass.png" width="31%" alt="Powder Pass"> <img src="media/024/Alpine-Sprint.png" width="31%" alt="Alpine Sprint"> <img src="media/024/Takeoff.png" width="31%" alt="Ridgeline Run"></p>
 
-**Previous mobile release · 0.2.3** · These downloads predate Apex Drop and Speed Run. · Android 8+ ARM64 and iPhone iOS 16+. Physical device testing is pending. The unsigned IPA needs Apple signing and provisioning before installation. [Release notes and checksums](https://github.com/calke96861/Core-Rush-Releases/releases/tag/v0.2.3).
+**Mobile playtest 0.2.4** · Android 8+ ARM64 and iPhone iOS 16+. Physical device testing is pending. The unsigned IPA needs Apple signing and provisioning before installation. [Release notes and checksums](https://github.com/calke96861/Core-Rush-Releases/releases/tag/v0.2.4).
 
 <p align="center">
-<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.2.3/CoreRush-0.2.3-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Signed Android APK"></a>
-<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.2.3/CoreRush-0.2.3-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Unsigned iPhone IPA"></a>
+<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.2.4/CoreRush-0.2.4-arm64.apk"><img src="mobile-apk.svg" width="46%" alt="Signed Android APK"></a>
+<a href="https://github.com/calke96861/Core-Rush-Releases/releases/download/v0.2.4/CoreRush-0.2.4-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="Unsigned iPhone IPA"></a>
 </p>
 
 
